@@ -4,7 +4,7 @@ namespace GenericCacheService;
 
 public interface ICacheEntry
 {
-    public DateTime? ExpirationDate { get; }
+    public DateTimeOffset? ExpirationDate { get; }
 
-    bool IsExpired(DateTime now);
+    bool IsExpired(DateTimeOffset now);
 }

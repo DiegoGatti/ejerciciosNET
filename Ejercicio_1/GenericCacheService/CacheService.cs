@@ -30,7 +30,7 @@ public class CacheService : ICacheService
         {
             if(_store.TryGetValue(key, out var cacheEntry))
             {
-                if(cacheEntry.IsExpired(DateTime.UtcNow))
+                if(cacheEntry.IsExpired(_timeProvider.GetUtcNow()))
                 {
                     _store.Remove(key);
                     return false;
@@ -52,7 +52,7 @@ public class CacheService : ICacheService
                 throw new KeyNotFoundException($"key {key} was not found.");
             }
 
-            if(cacheEntry.IsExpired(DateTime.UtcNow))
+            if(cacheEntry.IsExpired(_timeProvider.GetUtcNow()))
             {
                 _store.Remove(key);
                 throw new KeyNotFoundException($"key {key} was not found.");
@@ -86,7 +86,7 @@ public class CacheService : ICacheService
     {
         lock(_gate)
         {
-            var now = DateTime.UtcNow;
+            var now = _timeProvider.GetUtcNow();
             var toRemove = _store.Where(v => v.Value.IsExpired(now)).Select(v => v.Key).ToList();
 
             foreach (var key in toRemove)
@@ -110,7 +110,7 @@ public class CacheService : ICacheService
         
         lock (_gate)
         {
-            _store[key] = new CacheEntry<T>(value, ttl);
+            _store[key] = new CacheEntry<T>(value, ttl, _timeProvider);
         }
     }
 
@@ -122,7 +122,7 @@ public class CacheService : ICacheService
         {
             if (_store.TryGetValue(key, out ICacheEntry? storedValue))
             {
-                if (storedValue.IsExpired(DateTime.UtcNow))
+                if (storedValue.IsExpired(_timeProvider.GetUtcNow()))
                 {
                     _store.Remove(key);
                     value = default;
