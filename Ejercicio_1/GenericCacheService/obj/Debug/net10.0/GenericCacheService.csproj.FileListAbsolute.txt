@@ -1,0 +1,14 @@
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\bin\Debug\net10.0\GenericCacheService.exe
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\bin\Debug\net10.0\GenericCacheService.deps.json
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\bin\Debug\net10.0\GenericCacheService.runtimeconfig.json
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\bin\Debug\net10.0\GenericCacheService.dll
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\bin\Debug\net10.0\GenericCacheService.pdb
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.AssemblyInfoInputs.cache
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.AssemblyInfo.cs
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.csproj.CoreCompileInputs.cache
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.dll
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\refint\GenericCacheService.dll
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.pdb
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\GenericCacheService.genruntimeconfig.cache
+C:\Users\diego\repositories\ejerciciosNET\Ejercicio_1\GenericCacheService\obj\Debug\net10.0\ref\GenericCacheService.dll

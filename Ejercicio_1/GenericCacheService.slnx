@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GenerericCacheService.Tests/GenerericCacheService.Tests.csproj" />
+  <Project Path="GenericCacheService/GenericCacheService.csproj" />
+</Solution>
